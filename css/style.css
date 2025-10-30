@@ -1,0 +1,78 @@
+@font-face {
+  font-family: "poppins";
+  src: url("../fonts/Poppins-Regular.ttf");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../fonts/Poppins-Bold.ttf");
+  font-weight: 700;
+  font-style: normal;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins";
+  font-weight: 400;
+}
+
+#wrapper {
+  max-width: 1040px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 50px 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  row-gap: 30px;
+}
+
+table,
+th,
+td {
+  border: 1px solid #000000;
+  border-collapse: collapse;
+}
+
+th,
+td,
+input,
+button {
+  padding: 10px 20px;
+}
+
+th,
+button {
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+button {
+  cursor: pointer;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  row-gap: 10px;
+}
+
+#addition {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+}
+
+#listEmpty {
+  color: rgb(214, 3, 3);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-align: center;
+}
